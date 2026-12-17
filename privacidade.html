@@ -5,43 +5,225 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZConnect · Política de Privacidade</title>
 <style>
-  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; color: #111522; background: #f4f6fb; }
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; color: #111522; background: #f4f6fb; overflow-wrap: break-word; }
   h1 { font-size: 1.8rem; margin-bottom: .25rem; }
   h2 { font-size: 1.15rem; margin-top: 2rem; }
+  h3 { font-size: 1rem; margin-top: 1.25rem; margin-bottom: .25rem; }
   a { color: #8c620f; }
+  a:focus-visible { outline: 3px solid #8c620f; outline-offset: 2px; }
   .meta { color: #4b5265; margin-top: 0; }
+  li { margin-bottom: .4rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  caption { text-align: left; color: #4b5265; padding-bottom: .4rem; }
+  th, td { text-align: left; vertical-align: top; padding: .4rem .35rem .4rem 0; border-bottom: 1px solid #c3c9d8; }
 </style>
 </head>
 <body>
+<main>
 <h1>Política de Privacidade do ZConnect</h1>
-<p class="meta">Vigente desde 6 de dezembro de 2026</p>
+<p class="meta">Atualizado em 17 de dezembro de 2026</p>
 
-<p>O ZConnect é um app Android de uso pessoal que copia fotos de uma câmera Nikon da linha Z para o celular, pelo Wi-Fi da própria câmera ou por cabo USB-C. Esta política explica quais dados o app usa e o que acontece com eles.</p>
+<p>O ZConnect é um app para iPhone, iPad e Android que copia fotos de uma câmera Nikon da linha Z para o aparelho, pelo Wi-Fi da própria câmera (no Android, também por cabo USB-C). Esta página explica o que acontece com os seus dados nas versões de teste e nas versões das lojas.</p>
 
-<h2>O que o app não faz</h2>
-<p>O ZConnect não tem servidor próprio, não cria conta, não usa anúncios nem ferramentas de análise e não envia dados a terceiros. Nada do que está no seu celular ou na sua câmera é enviado ao desenvolvedor.</p>
+<h2>Em resumo</h2>
+<ul>
+  <li>Suas fotos ficam com você. Só saem do aparelho por escolha sua: Google Drive, compartilhamento ou backup de fotos do sistema.</li>
+  <li>Não há conta nem cadastro.</li>
+  <li>As versões de teste enviam relatórios técnicos ao desenvolvedor, e não dá para desligar.</li>
+  <li>As versões das lojas têm anúncios do Google AdMob e compras opcionais.</li>
+</ul>
 
-<h2>Fotos da câmera</h2>
-<p>O app nunca move nem altera as fotos do cartão da câmera e só apaga as que você escolher, depois de confirmar duas vezes. As cópias baixadas ficam na Galeria do celular, no álbum que você escolher.</p>
-<p>Os únicos ajustes que o app pode mudar na câmera são a data e a hora (para igualar ao celular) e o Picture Control usado nas próximas fotos, e só quando você pede. Fotos já tiradas não são alteradas.</p>
+<h2>Quem é o responsável</h2>
+<p>Pedro Sabino Filho (pessoa física) é o responsável pelo ZConnect e pelo tratamento dos dados. Contato: <a href="mailto:contato@bnp.ia.br">contato@bnp.ia.br</a>.</p>
 
-<h2>Localização</h2>
-<p>Se você ligar a opção “Localização nas fotos baixadas”, o app lê a posição do celular e grava as coordenadas apenas dentro das cópias salvas no celular. A localização não é enviada a lugar nenhum pelo app.</p>
+<h2>O que muda em cada versão</h2>
+<table>
+  <caption>Anúncios, compras e relatório de diagnóstico ao desenvolvedor, por versão</caption>
+  <thead>
+    <tr><th scope="col">Versão</th><th scope="col">Anúncios</th><th scope="col">Compras</th><th scope="col">Relatório</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">TestFlight (iPhone e iPad)</th><td>Não</td><td>Não</td><td>Sim</td></tr>
+    <tr><th scope="row">APK beta (Android)</th><td>Não</td><td>Não</td><td>Sim</td></tr>
+    <tr><th scope="row">App Store (iPhone e iPad)</th><td>Sim</td><td>Sim</td><td>Não</td></tr>
+    <tr><th scope="row">Google Play (Android)</th><td>Sim</td><td>Sim</td><td>Não</td></tr>
+  </tbody>
+</table>
+<p>TestFlight e APK beta são as versões de teste. Nas lojas, as compras são opcionais. Todas as versões têm Google Drive opcional, localização opcional e consulta de firmware no site da Nikon. O tratamento de pele existe só na versão de teste do Android. Nas versões das lojas, a Apple e o Google podem nos mostrar relatórios de falhas (de quem permite isso nas configurações do aparelho) e dados das vendas.</p>
 
-<h2>Google Drive</h2>
-<p>Se você ligar o envio ao Google Drive, o app pede ao Google acesso com a permissão <code>drive.file</code>. Com ela, o app só consegue ver e criar os arquivos que ele mesmo enviou; não tem acesso ao restante do seu Drive. As cópias das fotos são enviadas diretamente do seu celular para a sua conta Google, na pasta que você escolher no app (por padrão, <em>ZConnect</em>). O desenvolvedor não recebe essas fotos nem os dados da sua conta.</p>
-<p>O uso de informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
-<p>Você pode desligar o envio a qualquer momento em Ajustes e remover o acesso do app na sua conta Google em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h2>O que o app não coleta</h2>
+<ul>
+  <li>Não pede nome, e-mail, telefone nem documento, e não cria conta.</li>
+  <li>Não envia suas fotos, seus vídeos nem sua localização ao desenvolvedor.</li>
+  <li>Não pede acesso a contatos, microfone ou à câmera do aparelho.</li>
+  <li>Não recebe dados de cartão ou de pagamento.</li>
+  <li>Não identifica quem aparece nas fotos.</li>
+  <li>Não vendemos dados. No iPhone, o app não pede permissão para rastrear você em outros apps e sites.</li>
+</ul>
 
-<h2>Internet</h2>
-<p>Além do Google Drive (quando ligado), o app acessa a internet só para consultar no site oficial da Nikon se há firmware novo para a câmera. A consulta só abre a página pública do modelo da câmera e não envia nenhum dado seu.</p>
+<h2>O que fica só no seu aparelho</h2>
+<ul>
+  <li><strong>Fotos e vídeos baixados:</strong> no app Fotos (iPhone) ou na galeria (Android). Eles continuam lá mesmo se você desinstalar o app. Se o iCloud Fotos ou outro backup de fotos estiver ligado, o sistema pode sincronizá-los.</li>
+  <li><strong>Miniaturas e prévias da câmera:</strong> ficam só na memória.</li>
+  <li><strong>Presets (LUT .cube):</strong> os arquivos que você importa são copiados para a área privada do app e aplicados no próprio aparelho.</li>
+  <li><strong>Tratamento de pele</strong> (só na versão de teste do Android; vem desligado): o detector de rostos do próprio Android acha a posição de rostos de frente, sem internet. Não reconhece quem é a pessoa nem guarda os rostos. O app cria uma cópia JPG tratada e mantém o original.</li>
+  <li><strong>Ajustes, histórico de downloads e redes Wi-Fi das câmeras:</strong> na área privada do app. As senhas das redes ficam no Chaveiro (iPhone) ou cifradas pelo Android. No Android, o estado das compras também fica guardado no aparelho.</li>
+  <li><strong>Cópias para compartilhar:</strong> são temporárias. O iPhone as apaga ao fechar a tela de compartilhar; o Android, no compartilhamento seguinte.</li>
+</ul>
+<p>No Android, os dados internos do app não vão para o backup na nuvem. No iPhone, ajustes e relatórios ainda não enviados podem entrar no backup do aparelho.</p>
 
-<h2>Bloqueio do app</h2>
-<p>O bloqueio por digital, rosto ou PIN usa o sistema do Android. O app não tem acesso aos seus dados biométricos.</p>
+<h2>A câmera</h2>
+<p>O app conversa com a câmera só pela rede local (ou pelo cabo, no Android). Para a câmera vão um código aleatório desta instalação do app (usado no Wi-Fi; a câmera o guarda no pareamento), os disparos e ajustes que você pedir e, ao conectar, a data e a hora, se a opção estiver ligada (ela vem ligada e dá para desligar). O app não move nem altera as fotos do cartão e só apaga as que você escolher, depois de duas confirmações.</p>
+
+<h2>Relatório de diagnóstico (só nas versões de teste)</h2>
+<p>As versões de teste (iPhone e iPad pelo TestFlight, e o APK beta do Android) enviam relatórios técnicos ao desenvolvedor automaticamente, e <strong>não há como desligar</strong>. Eles servem para corrigir falhas e melhorar o app. Instaladas pela App Store ou pela Google Play, as versões das lojas não enviam relatórios. Só a cópia do iPhone em análise pela Apple, antes de ser publicada, pode enviar.</p>
+<p><strong>Quando sai:</strong> quando algo falha (a conexão cai, o pareamento não funciona, um download dá erro e casos parecidos) e também em uso normal: na primeira conexão com cada câmera ou firmware, em resumos de velocidade dos downloads e no teste do JPG 2.0 MP.</p>
+<p><strong>O que vai:</strong></p>
+<ul>
+  <li>um código aleatório da instalação, que não aparece nas telas do app;</li>
+  <li>a versão do app, o modelo do aparelho e a versão do sistema;</li>
+  <li>o modelo e o firmware da câmera e o tipo de conexão;</li>
+  <li>o motivo, a data e a hora;</li>
+  <li>até 400 linhas do registro técnico: comandos trocados com a câmera, o que ela aceita fazer, quantidades, tamanhos, tempos, velocidades e mensagens de erro. No Android, também a banda e a velocidade do Wi-Fi, endereços da rede local (como o do roteador) e, no tratamento de pele, quantos rostos foram achados e o tempo gasto.</li>
+</ul>
+<p>O relatório não tem campo de nome, e-mail ou conta. As versões atuais não colocam nele fotos, vídeos, localização, número de série da câmera nem nome de rede Wi-Fi.</p>
+<p><strong>Nomes de arquivos ou pastas podem aparecer.</strong> O app tenta tirá-los, mas no iPhone o texto de um erro do sistema ao salvar uma foto pode trazer o nome do arquivo, e no Android partes do nome de uma pasta ou evento com espaços podem passar. Versões de teste anteriores à noite de 14 de dezembro de 2026 enviavam nomes de arquivos (no Android, as anteriores à 1.18.13). No iPhone, essas versões antigas também podiam enviar, num erro de conexão, o nome da rede Wi-Fi da câmera, que pode conter o número de série. Se você ainda usa uma delas, atualize.</p>
+<p><strong>Para onde vai:</strong> por conexão segura (HTTPS), para um servidor do desenvolvedor na Cloudflare, com o banco de dados na América do Norte. A Cloudflare recebe o seu endereço IP para fazer a conexão, mas ele não é gravado no relatório.</p>
+<p><strong>Por qual rede:</strong> qualquer internet, inclusive 4G e 5G. Sem internet, o relatório fica guardado no aparelho (até 20 relatórios) e é enviado depois.</p>
+<p><strong>Quem vê:</strong> o desenvolvedor, que pode usar ferramentas de terceiros, inclusive de inteligência artificial, para analisar os relatórios. Eles não são vendidos nem usados para publicidade.</p>
+<p><strong>Por quanto tempo:</strong> até 90 dias; depois são apagados. Cópias de recuperação do banco de dados podem guardar algo já apagado por até 30 dias a mais. Cópias feitas para análise, como o histórico das ferramentas usadas, podem seguir o prazo da própria ferramenta.</p>
+<p><strong>Só no TestFlight:</strong> a própria Apple também entrega ao desenvolvedor registros de falha e de uso (que podem incluir nome e e-mail), dados do aparelho e, se você enviar, capturas de tela e comentários. Segundo a Apple, os comentários e as capturas ficam guardados por 1 ano, e os registros de falha e de uso podem ficar até os erros serem corrigidos. Para pedir a exclusão do que o desenvolvedor guardar desse material, escreva para <a href="mailto:contato@bnp.ia.br">contato@bnp.ia.br</a>. Veja a <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">explicação da Apple sobre o TestFlight</a> (em inglês).</p>
+
+<h2>Anúncios (só nas versões das lojas)</h2>
+<p>O app mostra faixas (banners) do Google AdMob no alto das abas Ao vivo, Câmera, Galeria e Ajustes. Elas não aparecem durante downloads, no visor ao vivo, na Captura Vinculada, na foto em tela cheia nem com o celular deitado (no iPad e em tablets, podem aparecer também na horizontal). Os anúncios são não personalizados (não são escolhidos pelo seu histórico) e de classificação geral.</p>
+<p>Mesmo assim, o Google informa que coleta:</p>
+<ul>
+  <li>o endereço IP e, a partir dele, a localização aproximada;</li>
+  <li>identificadores do aparelho e do app (no Android, o ID de publicidade, o ID de conjunto de apps e, se houver, outros ligados a contas do aparelho);</li>
+  <li>interações: abertura do app, toques e anúncios vistos;</li>
+  <li>dados de diagnóstico: falhas, travamentos, desempenho e consumo de energia.</li>
+</ul>
+<p>Isso serve para mostrar e medir anúncios, fazer análises, limitar repetições e combater fraudes. Como em qualquer pedido de anúncio, vão também o modelo do aparelho e a versão do sistema. O app não passa suas fotos nem o GPS do aparelho para os anúncios.</p>
+<p>No iPhone, o app não pede permissão de rastreamento, então o ID de publicidade da Apple (IDFA) chega zerado; a Apple pode medir, sem esse ID, se um anúncio levou à instalação de um app. No Android, o app consulta a ferramenta de consentimento do Google antes de iniciar os anúncios. Onde a lei exige (como na Europa), pode aparecer um pedido de consentimento, que você pode rever em “Privacidade dos anúncios”, nos Ajustes.</p>
+<p><strong>Como tirar os anúncios:</strong> compre “Remover anúncios” ou assine a Captura Vinculada; com uma dessas compras, o app nem inicia o kit de anúncios.</p>
+<p>Para limitar o uso do ID de publicidade no Android (os anúncios continuam aparecendo), apague-o nas configurações do aparelho (procure por “Anúncios”).</p>
+<p>Saiba <a href="https://www.google.com/policies/privacy/partners/">como o Google usa dados de apps parceiros</a> e leia a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
+<h2>Compras (só nas versões das lojas)</h2>
+<ul>
+  <li><strong>Remover anúncios:</strong> R$ 4,99, pagos uma única vez.</li>
+  <li><strong>Captura Vinculada:</strong> assinatura mensal de R$ 9,99, que renova automaticamente até ser cancelada. Enquanto ativa, também tira os anúncios.</li>
+</ul>
+<p>Vale o preço mostrado na loja na hora da compra. Quem cobra é a Apple (App Store) ou o Google (Google Play), cada um pela própria política (<a href="https://www.apple.com/legal/privacy/">privacidade da Apple</a> e <a href="https://policies.google.com/privacy">privacidade do Google</a>). O app não recebe dados de pagamento e não há servidor nosso para compras: ele só pergunta à loja o que você comprou e se continua valendo.</p>
+
+<h2>Google Drive (opcional)</h2>
+<p>Vem desligado. Se você ligar, cada foto ou vídeo baixado vai direto do aparelho para a sua conta Google: o arquivo salvo no aparelho (no JPG 2.0 MP e no HEIF, a cópia convertida), o nome e o tipo, na pasta que você escolher (por padrão, <em>ZConnect</em>, com subpastas por data). Por padrão, o NEF vai junto e o envio é só pelo Wi-Fi. O arquivo leva os dados que a câmera gravou e o local, se houver. O desenvolvedor não recebe essas fotos nem os dados da sua conta.</p>
+<p>O app pede só a permissão <code>drive.file</code>: vê e cria apenas os arquivos que ele mesmo enviou. Não pede seu nome nem e-mail e não vê a sua senha. O uso de informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+<p><strong>Para desconectar:</strong> no iPhone, use “Desconectar conta do Google” nos Ajustes do app (revoga o acesso, apaga a chave guardada e esvazia a fila). No Android, desligue o envio nos Ajustes do app e remova o acesso em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. O que já subiu fica no seu Drive até você apagar.</p>
+
+<h2>Localização (opcional)</h2>
+<p>Se você ligar “Localização nas fotos baixadas”, o app lê a posição do aparelho e grava o local nas cópias salvas nele (o cartão não é alterado; no Android, vale para JPG e NEF). A posição não vai no relatório nem ao desenvolvedor. Como o local fica guardado com a foto, pode ir junto se você enviar a foto ao Drive, compartilhar o original ou usar um backup de fotos.</p>
+<p>No Android 8 a 12, o app pede a permissão de localização para usar o Wi-Fi da câmera, mesmo que você não grave o local nas fotos.</p>
+
+<h2>Compartilhar fotos</h2>
+<p>Só acontece quando você manda. “Compartilhar” cria uma cópia JPEG menor, sem os dados EXIF nem o local; NEF, vídeos e fotos que não puderem ser convertidas vão como originais. “Enviar original” e “Lightroom” mandam o arquivo como está, com os dados da câmera e o local, se houver. Depois disso, valem as regras do app que você escolher.</p>
+
+<h2>Consulta de firmware na Nikon</h2>
+<p>Depois que você conecta uma câmera, o app consulta sozinho o site oficial da Nikon para saber se há firmware novo (ao abrir e ao conectar, no máximo a cada 12 horas). O endereço consultado indica o modelo da câmera, e a Nikon vê o seu IP, como em qualquer acesso. Não há opção para desligar.</p>
+
+<h2>Permissões e para que servem</h2>
+<h3>iPhone e iPad</h3>
+<ul>
+  <li><strong>Rede local:</strong> falar com a câmera. Se ela estiver no mesmo roteador, o app testa endereços da sua rede para achá-la.</li>
+  <li><strong>Wi-Fi:</strong> entrar na rede da câmera e ler o nome da rede atual.</li>
+  <li><strong>Fotos:</strong> salvar as cópias no álbum, mostrar o que o app trouxe e conferir a cópia antes de apagar do cartão.</li>
+  <li><strong>Localização durante o uso (opcional):</strong> gravar o local nas cópias.</li>
+  <li><strong>Face ID, Touch ID ou código (opcional):</strong> bloquear o app. O app só fica sabendo se a verificação deu certo.</li>
+  <li><strong>Notificações:</strong> avisar quando um download pausa.</li>
+</ul>
+<h3>Android</h3>
+<ul>
+  <li><strong>Internet e Wi-Fi:</strong> conectar à câmera e usar a rede que tem internet.</li>
+  <li><strong>Dispositivos próximos e rede local:</strong> achar a câmera. Não são usados para saber onde você está.</li>
+  <li><strong>Localização:</strong> no Android 8 a 12, para conectar; no 13 ou mais novo, só se você ligar o local nas fotos.</li>
+  <li><strong>Armazenamento (Android 9 ou mais antigo):</strong> salvar as fotos. O app não pede para ler a sua galeria; só acessa o que ele mesmo salvou.</li>
+  <li><strong>Notificações, serviço em primeiro plano, processador acordado e início após reiniciar:</strong> mostrar o andamento e continuar downloads e envios.</li>
+  <li><strong>USB:</strong> conectar por cabo; o Android pergunta antes.</li>
+  <li><strong>Biometria (opcional):</strong> bloquear o app.</li>
+  <li><strong>Ignorar a otimização de bateria (só nas versões de teste):</strong> continuar baixando com a tela apagada.</li>
+  <li><strong>Só na versão da Google Play:</strong> ID de publicidade e estado básico do telefone (usados pelos anúncios) e compras pela Google Play.</li>
+</ul>
+
+<h2>Segundo plano</h2>
+<ul>
+  <li><strong>Android:</strong> com a câmera conectada, fica uma notificação fixa e o app mantém o processador acordado. Se a conexão cair, ele tenta reconectar por até 60 minutos. O envio ao Drive e, na versão de teste, o dos relatórios podem ocorrer mesmo com o app fechado.</li>
+  <li><strong>iPhone e iPad:</strong> o sistema não mantém a conexão com a câmera em segundo plano. Ao sair com um download ou a Captura Vinculada em andamento, o app tenta terminar a foto em curso, encerra a conexão e avisa; a Captura Vinculada desliga. No iOS 26 há um recurso experimental, desligado por padrão, para continuar o download. Enquanto o app estiver ativo, os envios ao Drive e os relatórios podem continuar.</li>
+</ul>
+
+<h2 id="mensagens">Quando você escreve para nós</h2>
+<p>Se você escreve para o suporte ou faz um pedido sobre os seus dados, recebemos o seu e-mail, o nome que aparecer, o texto e os anexos, como capturas de tela. Usamos só para responder e resolver o caso. A nossa caixa de e-mail fica no iCloud, da Apple. Guardamos as mensagens pelo tempo necessário para isso; você pode pedir que sejam apagadas, salvo o que a lei mandar guardar.</p>
+<p>Antes de mandar uma captura de tela, cubra fotos de pessoas, o número de série da câmera e o nome da rede Wi-Fi.</p>
+
+<h2>Com quem os dados são compartilhados</h2>
+<p>Não vendemos dados. Outras empresas os recebem ou processam nestes casos:</p>
+<ul>
+  <li><strong>Cloudflare:</strong> hospeda o servidor dos relatórios (versões de teste).</li>
+  <li><strong>Ferramentas de análise, inclusive de inteligência artificial:</strong> estudo dos relatórios.</li>
+  <li><strong>Google:</strong> Drive (se ligado), anúncios e compras na Google Play.</li>
+  <li><strong>Parceiros de publicidade do Google e anunciantes</strong> (versões das lojas): podem receber dados sobre os anúncios, como desempenho, e veem o seu endereço IP quando um anúncio é carregado.</li>
+  <li><strong>Apple:</strong> compras na App Store, TestFlight, iCloud (se você usar) e o e-mail de contato.</li>
+  <li><strong>Nikon:</strong> consulta de firmware.</li>
+  <li><strong>O app que você escolher</strong> ao compartilhar uma foto.</li>
+</ul>
+<p>Quem trata dados para o ZConnect, ou como parceiro de anúncios, deve protegê-los no mesmo nível desta política ou superior, como exigem as lojas. A Nikon e o app que você escolher seguem as próprias regras.</p>
+<p><strong>Fora do Brasil:</strong> há transferência internacional de dados:</p>
+<ul>
+  <li><strong>Relatórios:</strong> ficam no banco de dados da Cloudflare na América do Norte, pelo prazo acima. O envio é por HTTPS e só o desenvolvedor, com as ferramentas que usa, tem acesso ao banco.</li>
+  <li><strong>Análise dos relatórios:</strong> as ferramentas usadas podem processá-los fora do Brasil, para achar a causa das falhas.</li>
+  <li><strong>Apple e Google:</strong> nos Estados Unidos e em outros países onde operam, para lojas, testes, anúncios, Drive e e-mail, pelos prazos e com as proteções das políticas deles.</li>
+</ul>
+
+<h2>Por que podemos tratar os dados (bases legais da LGPD)</h2>
+<ul>
+  <li><strong>Relatórios das versões de teste:</strong> legítimo interesse em corrigir falhas e melhorar o app. Para parar, desinstale a versão de teste.</li>
+  <li><strong>Anúncios:</strong> legítimo interesse, e consentimento onde a lei exige.</li>
+  <li><strong>Compras:</strong> execução do contrato.</li>
+  <li><strong>Google Drive, localização nas fotos e compartilhamento:</strong> o seu consentimento, quando você liga a opção ou toca no botão. Para retirar, desligue a opção.</li>
+  <li><strong>Mensagens que você envia:</strong> execução do contrato e, nos pedidos pela LGPD, cumprimento de obrigação legal.</li>
+</ul>
+
+<h2>Crianças</h2>
+<p>O ZConnect é uma ferramenta de fotografia e não é voltado a crianças. Não perguntamos a idade nem criamos contas. Se você é responsável por uma criança e acha que há dados dela nos relatórios, escreva para <a href="mailto:contato@bnp.ia.br">contato@bnp.ia.br</a>.</p>
+
+<h2 id="direitos">Seus direitos e como usá-los</h2>
+<p>Pela Lei Geral de Proteção de Dados (LGPD, art. 18), você pode pedir:</p>
+<ul>
+  <li>a confirmação de que tratamos dados seus e o acesso a eles;</li>
+  <li>a correção de dados incompletos, inexatos ou desatualizados;</li>
+  <li>a anonimização, o bloqueio ou a exclusão do que for desnecessário, excessivo ou usado de forma irregular;</li>
+  <li>a exclusão do que foi tratado com o seu consentimento e a retirada desse consentimento, além de saber o que acontece se você não consentir;</li>
+  <li>a informação sobre com quem compartilhamos os dados;</li>
+  <li>a portabilidade dos dados e a oposição a um uso irregular.</li>
+</ul>
+<p>Você também pode reclamar à <a href="https://www.gov.br/anpd/pt-br">Autoridade Nacional de Proteção de Dados (ANPD)</a>.</p>
+<h3>Como pedir</h3>
+<p>Escreva para <a href="mailto:contato@bnp.ia.br">contato@bnp.ia.br</a>. Como os relatórios não têm um campo com o seu nome, informe o modelo do aparelho, o modelo da câmera e as datas e horários aproximados em que você usou a versão de teste. O código da instalação não aparece no app, por isso pode não ser possível identificar com certeza todos os seus relatórios; os que não forem identificados são apagados no prazo normal. Podemos pedir mais detalhes para não apagar dados de outra pessoa.</p>
+<h3>O que você mesmo pode fazer</h3>
+<ul>
+  <li><strong>Parar os relatórios:</strong> desinstale a versão de teste.</li>
+  <li><strong>Anúncios (versões das lojas):</strong> desinstalar o app interrompe a coleta; comprar “Remover anúncios” ou assinar a Captura Vinculada faz o app deixar de iniciar o kit de anúncios. Para ver, ajustar ou apagar o que o Google guarda, use o <a href="https://myadcenter.google.com">Meu Centro de Anúncios</a> e os controles e o contato indicados na <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</li>
+  <li><strong>Google Drive:</strong> no iPhone, desconecte antes de desinstalar, porque a chave de acesso pode continuar guardada no Chaveiro; no Android, remova o acesso na sua conta Google. Os arquivos já enviados você apaga no próprio Drive.</li>
+  <li><strong>Fotos:</strong> apague no app Fotos ou na galeria.</li>
+  <li><strong>Histórico e redes:</strong> no app, você pode esquecer as fotos já baixadas e esquecer uma rede Wi-Fi.</li>
+</ul>
+
+<h2>Mudanças nesta política</h2>
+<p>Se algo mudar, publicaremos a nova versão nesta página, com a data atualizada no topo. A versão anterior, de 6 de dezembro de 2026, dizia que nada era enviado ao desenvolvedor. Desde 7 de dezembro, as versões de teste enviam os relatórios descritos acima.</p>
 
 <h2>Contato</h2>
-<p>Dúvidas sobre esta política: abra um chamado em <a href="https://github.com/PSFCODE/zconnect/issues">github.com/PSFCODE/zconnect/issues</a>.</p>
+<p>Pedro Sabino Filho · <a href="mailto:contato@bnp.ia.br">contato@bnp.ia.br</a>. Para dúvidas de uso, veja a página de <a href="suporte.html">Suporte</a>.</p>
 
 <p><a href="./">Voltar ao início</a></p>
+</main>
 </body>
 </html>
