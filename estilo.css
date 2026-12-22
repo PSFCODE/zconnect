@@ -1,0 +1,23 @@
+/* Política e Suporte no estilo do app (mesmas cores da página inicial). */
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 2rem 1rem 4rem; font: 16px/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; color: #f4f6fb; overflow-wrap: break-word; min-height: 100vh;
+  background:
+    radial-gradient(40rem 30rem at 0% 0%, #6e50da55, transparent 70%),
+    radial-gradient(40rem 32rem at 100% 35%, #2f6be04d, transparent 70%),
+    radial-gradient(36rem 30rem at 15% 100%, #c25e1440, transparent 70%),
+    #080d18; }
+.marca { display: flex; align-items: center; justify-content: center; gap: .75rem; margin-bottom: 1.5rem; color: #f4f6fb; text-decoration: none; font-weight: 600; font-size: 1.3rem; }
+.marca img { width: 48px; height: 48px; border-radius: 12px; border: 1px solid #ffffff29; }
+main { max-width: 46rem; margin: 0 auto; padding: 1.75rem 1.5rem; border-radius: 24px; border: 1px solid #ffffff29; border-top-color: #ffffff55; background: linear-gradient(160deg, #151a2acc, #0e1220cc); }
+h1 { font-size: 1.8rem; margin: 0 0 .25rem; }
+h2 { font-size: 1.15rem; margin-top: 2rem; color: #8dbbff; }
+h3 { font-size: 1rem; margin: 1.25rem 0 .25rem; }
+a { color: #ffdd00; }
+a:focus-visible { outline: 3px solid #ffdd00; outline-offset: 2px; }
+.meta, caption { color: #aab1c2; }
+.meta { margin-top: 0; }
+li { margin-bottom: .4rem; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+caption { text-align: left; padding-bottom: .4rem; }
+th, td { text-align: left; vertical-align: top; padding: .4rem .35rem .4rem 0; border-bottom: 1px solid #ffffff29; }
