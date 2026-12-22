@@ -3,27 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZConnect</title>
+<title>ZConnect: as fotos da sua Nikon Z no celular</title>
+<meta name="description" content="App independente para Android, iPhone e iPad que copia as fotos da sua câmera Nikon Z para o aparelho.">
+<link rel="icon" href="icone.png">
 <style>
-  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; color: #111522; background: #f4f6fb; }
-  h1 { font-size: 2rem; margin-bottom: .25rem; }
-  a { color: #8c620f; }
+  :root { color-scheme: dark; --fundo: #080d18; --texto: #f4f6fb; --texto2: #aab1c2; --ouro: #ffdd00; --borda: #ffffff29; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 16px/1.55 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; color: var(--texto); min-height: 100vh;
+    background:
+      radial-gradient(40rem 30rem at 0% 0%, #6e50da55, transparent 70%),
+      radial-gradient(40rem 32rem at 100% 35%, #2f6be04d, transparent 70%),
+      radial-gradient(36rem 30rem at 15% 100%, #c25e1440, transparent 70%),
+      var(--fundo); }
+  .pagina { max-width: 62rem; margin: 0 auto; padding: 3.5rem 1.25rem 3rem; }
+  header { text-align: center; }
+  header img { width: 96px; height: 96px; border-radius: 24px; border: 1px solid var(--borda); }
+  h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); margin-top: 1rem; letter-spacing: -.02em; }
+  .chamada { font-size: clamp(1.05rem, 3vw, 1.3rem); color: var(--texto2); max-width: 36rem; margin: .5rem auto 0; }
+  .selo { display: inline-block; margin-top: 1.5rem; padding: .55rem 1.2rem; border-radius: 99px; background: var(--ouro); color: #0a0908; font-weight: 600; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; margin-top: 3rem; }
+  .cartao { padding: 1.4rem; border-radius: 24px; border: 1px solid var(--borda); border-top-color: #ffffff55;
+    background: linear-gradient(160deg, var(--a), var(--b)); }
+  .cartao h2 { font-size: 1.15rem; color: var(--t); margin-bottom: .4rem; }
+  .cartao p { color: #dfe3ee; font-size: .95rem; }
+  .noite { --a: #1c3560cc; --b: #0d172dcc; --t: #8dbbff; }
+  .folha { --a: #154634cc; --b: #0b1d18cc; --t: #7be3a9; }
+  .ambar { --a: #573217cc; --b: #1d130dcc; --t: #ffb878; }
+  .violeta { --a: #382a68cc; --b: #141027cc; --t: #c1adff; }
+  .verde { --a: #114751cc; --b: #0a1c21cc; --t: #79e0e4; }
+  .ouro { --a: #443c0acc; --b: #181609cc; --t: #ffdd00; }
+  footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--borda); text-align: center; color: var(--texto2); font-size: .9rem; }
+  footer p { margin-top: .5rem; }
+  a { color: var(--ouro); }
 </style>
 </head>
 <body>
-<h1>ZConnect</h1>
-<p>App independente para Android, iPhone e iPad que copia fotos de uma câmera Nikon da linha Z para o aparelho, pelo Wi-Fi da própria câmera (no Android, também por cabo USB-C).</p>
-<ul>
-  <li>Nunca altera as fotos do cartão; só apaga as que você escolher, com duas confirmações.</li>
-  <li>Ao conectar, acerta a data e a hora da câmera (dá para desligar). O resto só muda quando você pedir: Picture Control, exposição, foco e balanço de branco das próximas fotos.</li>
-  <li>Escolha do formato ao baixar (JPG, RAW, HEIF, 2 MP), estrelas, comparar e prévia com EXIF.</li>
-  <li>Localização do celular gravada nas cópias, se você quiser.</li>
-  <li>Envio opcional das cópias para uma pasta do seu Google Drive, com o nome que você escolher.</li>
-</ul>
-<p><a href="privacidade.html">Política de Privacidade</a></p>
-<p><a href="suporte.html">Suporte</a> · Contato: <a href="mailto:contato@bnp.ia.br">contato@bnp.ia.br</a></p>
-<p>Sem afiliação com a Nikon Corporation.</p>
-<p>ZConnect é um sistema da <a href="https://bnp.ia.br">BNP.ia.br</a>.</p>
-<p>Pedro Carlos dos Santos Sabino Filho LTDA · CNPJ 55.939.955/0001-09</p>
+<div class="pagina">
+  <header>
+    <img src="icone.png" alt="Ícone do ZConnect">
+    <h1>ZConnect</h1>
+    <p class="chamada">As fotos da sua Nikon Z no celular, direto da câmera. Para Android, iPhone e iPad.</p>
+    <span class="selo">Em teste · em breve nas lojas</span>
+  </header>
+
+  <main class="grade">
+    <section class="cartao noite">
+      <h2>Conexão</h2>
+      <p>Pelo Wi-Fi da própria câmera, sem computador. No Android, também por cabo USB-C.</p>
+    </section>
+    <section class="cartao folha">
+      <h2>Download</h2>
+      <p>JPG de 2 ou 8 MP, JPG original, RAW + JPG ou só RAW. Automático enquanto você fotografa, se quiser.</p>
+    </section>
+    <section class="cartao violeta">
+      <h2>Cartão da câmera</h2>
+      <p>Cartões e pastas, filtros, ordenação, estrelas, comparar fotos e prévia com dados EXIF.</p>
+    </section>
+    <section class="cartao ambar">
+      <h2>Captura Vinculada</h2>
+      <p>Cada foto tirada vai sozinha para o álbum do evento, com preset e tratamento de pele opcionais. Por assinatura.</p>
+    </section>
+    <section class="cartao verde">
+      <h2>Controle remoto</h2>
+      <p>Disparo, visor ao vivo, exposição, Picture Control e acerto de data e hora da câmera.</p>
+    </section>
+    <section class="cartao ouro">
+      <h2>Suas fotos são suas</h2>
+      <p>O app só apaga do cartão o que você escolher, com duas confirmações. GPS nas cópias e envio ao seu Google Drive são opcionais.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="privacidade.html">Política de Privacidade</a> · <a href="suporte.html">Suporte</a> · <a href="mailto:contato@bnp.ia.br">contato@bnp.ia.br</a></p>
+    <p>App independente, sem afiliação com a Nikon Corporation.</p>
+    <p>ZConnect é um sistema da <a href="https://bnp.ia.br">BNP.ia.br</a>.</p>
+    <p>Pedro Carlos dos Santos Sabino Filho LTDA · CNPJ 55.939.955/0001-09</p>
+  </footer>
+</div>
 </body>
 </html>
